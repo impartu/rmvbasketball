@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>window.dataLayer=[];function gtag(){window.dataLayer.push(arguments)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5onfive Genesis | Family Hub</title>
+<meta name="description" content="Schedule, stats, highlights and photos for 5onfive Genesis families.">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="theme-color" content="#d7141a">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="5onfive Genesis | Family Hub">
+<meta property="og:description" content="Schedule, stats, highlights and photos for 5onfive Genesis families.">
+<meta property="og:image" content="https://rmvbasketball.com/genesis/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d7141a;--ink:#131419;--gray:#5d616d;--line:#e5e6eb;--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:18px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f5f6f8;color:var(--ink);font:700 15px/1.4 Nunito,Arial,sans-serif}
+body:has(dialog[open]){overflow:hidden}
+.wrap{width:min(1140px,92%);margin:auto}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}
+button{font:inherit;padding:0;background:none;border:0}
+button,a,nav,.brand,.bar,.kicker,.meta,.meta span,.place,.actions,.weektitle,.notice,.weekfoot,.fresh,#sync,#sync span,.dialog-head,.result,header .wrap{display:flex;align-items:center}
+a,button{gap:8px;min-height:44px;font-size:14px;font-weight:800}
+a:hover,button:hover{color:var(--red)}
+:focus-visible{outline:3px solid #2082fc;outline-offset:2px}
+svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+header{background:white;border-bottom:1px solid var(--line);margin-bottom:25px}
+header .wrap,.bar,.weekfoot,.fresh,.dialog-head,.result{justify-content:space-between}
+header .wrap{height:80px}
+.brand{gap:16px}
+.brand img{width:86px;height:auto}
+.brand strong{font:italic 800 25px/1.1 var(--display);text-transform:uppercase;border-left:1px solid #d7d8de;padding-left:16px}
+nav{height:100%;gap:32px}
+nav a{height:100%;color:var(--gray);position:relative}
+nav svg{display:none}
+nav a[aria-current]{color:var(--red);font-weight:900}
+nav a[aria-current]:after{content:"";position:absolute;bottom:0;width:100%;height:3px;background:var(--red)}
+.hub,.round,.choices>*{border:1px solid #d9dae0;border-radius:9px;justify-content:center;padding:0 15px}
+.hub svg{width:17px}
+.hero{position:relative;background:linear-gradient(90deg,#09090b 0%,#09090b 30%,#09090bc4 49%,transparent 78%),url(ball.webp) right 32%/68% auto no-repeat,#09090b;color:white;border-radius:19px;padding:34px 40px;overflow:hidden}
+.kicker{gap:14px;font-size:15px;font-weight:800}
+.kicker b,.story span,.caption{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:900}
+.kicker b{padding:5px 10px;background:var(--red);border-radius:5px;font-size:11px}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,.story strong{font-family:var(--display);font-weight:800;line-height:1.02;text-transform:uppercase}
+h1{font-size:clamp(38px,4.42vw,58px);font-style:italic;margin:16px 0 20px;max-width:83%;letter-spacing:-.015em;text-wrap:balance}
+h1 i{font-size:.73em;color:#ff4349;margin:0 .05em}
+.meta,.place{font-size:17px;font-weight:800;gap:10px}
+.meta{gap:0;flex-wrap:wrap;row-gap:7px}
+.meta span{gap:8px}
+.meta span+span{border-left:1px solid #ffffff4a;margin-left:17px;padding-left:17px}
+.meta svg,.place svg{color:#ff474d;width:20px;height:20px}
+.place{margin:10px 0 0;gap:8px}
+.actions{gap:11px;margin-top:26px}
+.actions>*,.choices>*{padding:0 18px;min-height:46px;border-radius:9px;justify-content:center}
+.actions>*{border:1px solid #ffffff50;background:#ffffff10}
+.actions [aria-label]{width:46px;padding:0}
+.primary,.actions .primary{background:var(--red);border-color:var(--red);color:white}
+.primary:hover,.actions .primary:hover{background:#b60811;color:white}
+.actions>*:hover{color:white;background:#ffffff36}
+.fresh{color:var(--gray);font-size:12px;gap:8px;padding:2px 4px}
+#sync{gap:7px 16px;flex-wrap:wrap}
+#sync span{gap:7px}
+.dot{display:block;width:7px;height:7px;background:#178858;border-radius:50%}
+.dot.stale{background:#c97307}
+.warning{color:#a04304}
+.fresh button{font-size:12px;gap:6px}
+.fresh svg,.bar svg,.weekfoot svg{width:16px;height:16px}
+.columns{display:grid;grid-template-columns:1.43fr 1fr;gap:26px;margin-top:6px}
+.columns section{display:flex;flex-direction:column;min-width:0}
+.bar{margin:0 0 11px;min-height:44px}
+h2{font-style:italic;font-size:30px;display:flex;align-items:center;gap:14px}
+h2:before{content:"";width:5px;height:.76em;margin-left:3px;transform:skew(-13deg);background:var(--red);box-shadow:7px 0 var(--red)}
+.bar button{color:var(--red);gap:6px}
+.bar button:hover,.weekfoot button:hover{text-decoration:underline}
+.panel,#resources ul{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 4px #12142204}
+.panel{flex:1;padding:0 22px;display:flex;flex-direction:column}
+.weektitle{justify-content:space-between;padding:18px 0 15px;gap:8px}
+.weektitle strong{font-size:19px;font-weight:900;letter-spacing:-.4px}
+small{display:block;font-size:13px;font-weight:700;color:var(--gray);margin-top:2px}
+.status,em{color:#924207;background:#fff1db;font:800 12px/1.4 Nunito,Arial,sans-serif;display:inline-block;padding:4px 9px;border-radius:6px}
+.status.yes{background:#e6f6ef;color:#11764b}
+em{margin:6px 5px 0 0}
+.days{display:flex;background:#f2f3f6;padding:4px;border-radius:10px}
+.days button{flex:1;justify-content:center;color:var(--gray);min-height:38px;border-radius:7px}
+.days [aria-pressed=true]{background:#191a20;color:white}
+.game{width:100%;text-align:left;padding:15px 0;gap:16px}
+.game+.game,.weekfoot,.link+ .link,#resources li+li,.result,article{border-top:1px solid var(--line)}
+.game b{flex:0 0 93px;font-size:16px;font-weight:900}
+.game span{flex:1;border-left:1px solid var(--line);padding-left:18px}
+.game strong{font-weight:900;font-size:16px}
+.game svg,.go{color:#858993}
+.notice{gap:7px;color:#924207;background:#fff4e3;border-radius:8px;padding:10px 12px;font-size:13px;margin-bottom:16px}
+.notice svg{width:16px}
+.weekfoot{margin-top:auto;padding:3px 0}
+.weekfoot button{font-size:13px}
+#stats{padding:22px;justify-content:space-between}
+.ticker{display:grid;grid-template-columns:repeat(3,1fr);padding:5px 0 21px;border-bottom:1px solid var(--line);text-align:center;color:var(--gray);font-size:13px}
+.ticker div+div{border-left:1px solid var(--line)}
+.ticker strong{display:block;color:var(--ink);font:800 42px/1 var(--display);margin-bottom:5px}
+.ticker div:first-child strong{color:var(--red)}
+.caption{font-size:11px;color:var(--gray);margin:18px 0 8px;letter-spacing:.75px}
+.metric{display:grid;grid-template-columns:1fr minmax(50px,29%) 15% 14%;align-items:center;min-height:54px;gap:7px}
+.metric b{font-weight:800}
+.metric strong{font-size:21px;text-align:right;font-weight:900}
+.spark{width:100%;height:32px;color:var(--red);stroke-width:2.2;overflow:visible}
+.metric span{text-align:center;font-size:13px;color:#626673;background:#f3f4f6;padding:4px;border-radius:6px;font-weight:900}
+.metric .gain{color:#11764b;background:#e6f6ef}
+.data-note{font-size:11px;text-align:center}
+#rewind,#resources{margin-top:26px}
+#recaps,#resources ul{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.story{display:flex;flex-direction:column;align-items:start;position:relative;background:linear-gradient(115deg,#17181d 70%,#292a30 70%,#292a30 76%,#23242b 76%);padding:20px 22px;border-radius:14px;color:white;text-align:left}
+.story:first-child{background:linear-gradient(115deg,#c50b14 70%,#ef2028 70%,#ef2028 76%,#df121b 76%)}
+.story strong{font-size:25px;min-height:2.05em}
+.story b{font:italic 800 36px/1 var(--display)}
+.story svg{position:absolute;right:22px;bottom:23px}
+.story:hover{color:white;box-shadow:0 0 0 3px #f38689}
+#resources h3{font-size:16px;margin:22px 0 10px;font-weight:900}
+#resources ul{list-style:none;margin:0;padding:0 18px;gap:0 20px}
+#resources li+li{border:none}
+#resources li:nth-child(n+4){border-top:1px solid var(--line)}
+.link{display:flex;gap:12px;padding:16px 0}
+.link b{font-size:15px;font-weight:900}
+.ic,.go{display:flex}
+.ic{color:var(--red)}
+.ic svg{width:22px;height:22px}
+.go{margin-left:auto}
+footer{text-align:center;color:var(--gray);padding:35px 0;font-size:13px}
+dialog{width:min(470px,94%);max-height:87dvh;border:0;border-radius:18px;padding:22px;color:inherit}
+dialog::backdrop{background:#0d1019a8}
+.dialog-head{margin-bottom:16px}
+.round{width:44px}
+#detail p,#week p{margin:12px 0;color:var(--gray)}
+#detail h3{margin-top:18px;font-weight:900}
+.choices,article{display:grid;gap:9px;margin-top:18px}
+article,.result{padding:12px 0;gap:4px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}
+th,td{padding:10px 0;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+textarea{width:100%;font:inherit}
+#toast:not(:empty){position:fixed;bottom:100px;left:50%;transform:translateX(-50%);border-radius:12px;background:#16171d;padding:14px;color:white;z-index:5}
+@media(max-width:950px){
+ nav{gap:18px}
+ .columns{gap:16px;grid-template-columns:1.25fr 1fr}
+ .panel,#stats{padding-inline:16px}
+ .hero{padding:28px;background-size:auto,auto 100%}
+ #resources ul{grid-template-columns:1fr 1fr}
+ #resources li:nth-child(n+3){border-top:1px solid var(--line)}
+ .metric{font-size:14px}
+}
+@media(max-width:800px){
+ nav{position:fixed;bottom:0;left:0;right:0;gap:0;z-index:3;background:white;border-top:1px solid var(--line);height:auto;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 18px #1112}
+ nav a{flex:1;justify-content:center;flex-direction:column;font-size:11px;gap:4px;height:64px}
+ nav svg{display:block;width:21px;height:21px}
+ nav a[aria-current]:after{bottom:auto;top:0;width:40px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ header{margin-bottom:16px}
+ header .wrap{height:70px}
+ .columns{grid-template-columns:1fr;gap:22px}
+ #recaps{grid-template-columns:1fr}
+ .story{display:grid;grid-template-columns:1fr auto auto;column-gap:15px}
+ .story strong{min-height:0;grid-column:1;font-size:22px}
+ .story b,.story svg{position:static;grid-row:1/3;align-self:center}
+ .story b{grid-column:2}
+ .story svg{grid-column:3}
+}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 30px)}
+ header .wrap{height:65px}
+ .brand{gap:10px}
+ .brand img{width:68px}
+ .brand strong{font-size:21px;padding-left:10px}
+ .hub{font-size:12px;gap:6px;padding:0 10px;border:none}
+ .hero{border-radius:15px;padding:21px 17px;background:linear-gradient(0deg,#09090b 0%,#09090b 27%,transparent 80%),linear-gradient(90deg,#09090b 0%,#09090bae 48%,transparent 100%),url(ball.webp) right -48px top/auto 83% no-repeat,#09090b}
+ h1{font-size:clamp(31px,8.8vw,45px);max-width:87%;margin:18px 0;line-height:1.03;letter-spacing:-.01em}
+ .kicker{gap:9px;font-size:12px;text-shadow:0 1px 5px #000}
+ .kicker b{padding:4px 7px;font-size:10px;letter-spacing:.7px}
+ .meta,.place{font-size:13px;gap:6px;text-shadow:0 1px 4px black}
+ .meta{gap:0}
+ .meta span,.place{gap:5px}
+ .meta span+span{padding-left:8px;margin-left:8px}
+ .meta svg,.place svg{width:16px;height:16px}
+ .actions{margin-top:20px;gap:7px}
+ .actions>*{font-size:13px;gap:6px;min-height:44px;padding:0 8px;flex:auto}
+ .actions [aria-label]{flex:none;width:44px}
+ .actions svg{width:17px}
+ .fresh{padding:11px 1px}
+ #sync{display:grid;gap:3px;font-size:11px}
+ .columns{margin-top:0}
+ h2{font-size:26px}
+ .bar{margin-bottom:7px}
+ .bar button{font-size:13px}
+ .weektitle strong{font-size:16px}
+ .weektitle small,small{font-size:12px}
+ .game{gap:9px;padding:14px 0}
+ .game b{flex-basis:73px;font-size:14px}
+ .game strong{font-size:14px}
+ .game span{padding-left:10px}
+ .days button{min-height:44px;font-size:13px}
+ .notice,.weekfoot button{font-size:12px}
+ .weekfoot button{gap:5px}
+ .ticker strong{font-size:36px}
+ #resources ul{display:block}
+ #resources li+li{border-top:1px solid var(--line)}
+ .story{padding:17px}
+}
+@media(max-width:370px){
+ .wrap{width:calc(100% - 20px)}
+ .hero,.panel,#stats{padding-inline:12px}
+ .actions>*{font-size:12px;padding:0 4px}
+ .meta,.place{font-size:12px}
+ .meta span+span{margin-left:5px;padding-left:5px}
+ .meta span:last-child svg{display:none}
+ .hub{padding:0}
+ .metric{grid-template-columns:1fr 23% 16% 16%}
+ .weekfoot button{font-size:11px}
+}
+#huddle{margin-top:20px}
+#huddle p{font-size:13px;color:#924207;padding-top:14px}
+#detail .days{margin-top:10px}
+.hero .place{margin-bottom:3px}
+.days button{min-height:44px}
+#stats{justify-content:flex-start}
+.metric{flex:1}
+button,a,body{font-synthesis:none}
+@media(min-width:801px){#stats{max-height:430px}}
+.moved{color:#ffe4b8;font-size:11px;background:#523718;border-radius:5px;padding:3px 6px}
+.caution{color:#ffd19a;font-weight:900;margin-bottom:14px}
+@media(max-width:370px){.moved{font-size:10px}}
+@media(min-width:801px){.days button{min-height:44px}}
+</style>
+</head>
+<body id="home"><aside id="sample-only" style="background:#191a20;color:white;padding:8px;text-align:center">Fictional development data · Links disabled</aside>
+<header><div class="wrap">
+<a class="brand" href="#home"><img src="logo.png" alt="5onfive Genesis" width="900" height="608"><strong>Family Hub</strong></a>
+<nav aria-label="Main">
+<a href="#home" aria-current="location"><i data-icon="home"></i>Overview</a>
+<a href="#schedule"><i data-icon="calendar"></i>Schedule</a>
+<a href="#pulse"><i data-icon="pulse"></i>Team Pulse</a>
+<a href="#resources"><i data-icon="grid"></i>Resources</a>
+</nav>
+<button data-action="hub" class="hub"><i data-icon="share"></i>Share hub</button>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-label="Up next" id="hero"><h1>5onfive Genesis</h1>Checking schedule…</section>
+<div class="fresh"><div id="sync" role="status"></div><button data-action="refresh" aria-label="Refresh schedule"><i data-icon="refresh"></i>Refresh</button></div>
+<div class="columns">
+<section id="schedule">
+<div class="bar"><h2>Schedule</h2><button data-action="season">All tournaments <i data-icon="arrow"></i></button></div>
+<div id="week" class="panel"></div><div id="huddle" hidden></div>
+</section>
+<section id="pulse">
+<div class="bar"><h2>Team Pulse</h2><button data-action="trends">View trends <i data-icon="arrow"></i></button></div>
+<div id="stats" class="panel"></div>
+</section>
+</div>
+<section id="rewind">
+<div class="bar"><h2>Genesis Rewind</h2><button data-action="film">Game film <i data-icon="external"></i></button></div>
+<div id="recaps"></div>
+</section>
+<section id="resources">
+<div class="bar"><h2>Team resources</h2></div>
+  <h3>Schedule &amp; Stats</h3>
+  <ul>
+    <li><a class="link" data-resource-id="sample_1" data-resource-name="Sample 1" href="https://example.invalid/resource/1" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+      <span class="txt"><b>Tournament Schedule</b><small>Dates, locations and game times</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_2" data-resource-name="Sample 2" href="https://example.invalid/resource/2" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 4H6l7 8-7 8h12"/></svg></span>
+      <span class="txt"><b>Player Totals</b><small>Season totals for every player</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_3" data-resource-name="Sample 3" href="https://example.invalid/resource/3" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h11M9 12h11M9 19h11"/><circle cx="4.5" cy="5" r="1.5"/><circle cx="4.5" cy="12" r="1.5"/><circle cx="4.5" cy="19" r="1.5"/></svg></span>
+      <span class="txt"><b>Player Stats by Game</b><small>Key stats by player, game by game</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_4" data-resource-name="Sample 4" href="https://example.invalid/resource/4" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+      <span class="txt"><b>Game Stats</b><small>Detailed box score for every game</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+
+  <h3>Video &amp; Highlights</h3>
+  <ul>
+    <li><a class="link" data-resource-id="sample_5" data-resource-name="Sample 5" href="https://example.invalid/resource/5" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+      <span class="txt"><b>Highlights by Player</b><small>Each player&rsquo;s clips in their own folder</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_6" data-resource-name="Sample 6" href="https://example.invalid/resource/6" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 7.5v9l7.5-4.5z"/></svg></span>
+      <span class="txt"><b>YouTube Playlist</b><small>Every play tagged in the description</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_7" data-resource-name="Sample 7" href="https://example.invalid/resource/7" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg></span>
+      <span class="txt"><b>HoopIQ</b><small>Full game film &middot; account required</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+
+  <h3>Photos &amp; Files</h3>
+  <ul>
+    <li><a class="link" data-resource-id="sample_8" data-resource-name="Sample 8" href="https://example.invalid/resource/8" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></span>
+      <span class="txt"><b>Parent Media Uploads</b><small>Drop your game videos and clips here</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_9" data-resource-name="Sample 9" href="https://example.invalid/resource/9" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg></span>
+      <span class="txt"><b>Photos</b><small>Browse team photos &mdash; add yours too</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_10" data-resource-name="Sample 10" href="https://example.invalid/resource/10" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+      <span class="txt"><b>Team Drive Folder</b><small>Everything else, all in one place</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+
+  <h3>Social Media</h3>
+  <ul>
+    <li><a class="link" data-resource-id="sample_11" data-resource-name="Sample 11" href="https://example.invalid/resource/11" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="txt"><b>Instagram</b><small>@example</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_12" data-resource-name="Sample 12" href="https://example.invalid/resource/12" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="txt"><b>Instagram</b><small>@example</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="link" data-resource-id="sample_13" data-resource-name="Sample 13" href="https://example.invalid/resource/13" target="_blank" rel="noopener noreferrer">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="txt"><b>Instagram</b><small>@example</small></span>
+      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+
+  <footer>Tip: tap Share &rarr; <b>Add to Home Screen</b> to keep this hub one tap away.</footer>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="title"><div class="dialog-head"><h2 id="title"></h2><button class="round" aria-label="Close" data-action="close"><i data-icon="close"></i></button></div><div id="detail"></div></dialog>
+<div id="toast" role="status"></div>
+<script>
+'use strict';
+(()=>{
+  // RFC 4180-style parser: quoted fields may hold commas, newlines and "" escapes.
+  function parseCSV(text) {
+    var rows = [], row = [], field = "", q = false, i = 0, c;
+    text = text.replace(/^﻿/, "");
+    while (i < text.length) {
+      c = text[i++];
+      if (q) {
+        if (c === '"') {
+          if (text[i] === '"') { field += '"'; i++; } else q = false;
+        } else field += c;
+      } else if (c === '"') q = true;
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\n" || c === "\r") {
+        if (c === "\r" && text[i] === "\n") i++;
+        row.push(field); rows.push(row); row = []; field = "";
+      } else field += c;
+    }
+    if (q) throw Error("Truncated CSV");
+    if (field || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+const $ = id => document.getElementById(id);
+const paths = {
+ home:'M3 10l9-7 9 7v11h-6v-7H9v7H3Z',
+ calendar:'M3 5h18v16H3zM3 10h18M7 3v4m10-4v4M8 14h2m4 0h2m-8 3h2',
+ share:'M8 11l8-5m-8 7 8 5M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ grid:'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z',
+ pulse:'M2 12h5l3-9 4 18 3-9h5', arrow:'M3 12h17m-6-6 6 6-6 6',
+ external:'M13 4h7v7m0-7L9 15m0-10H4v15h15v-5',
+ pin:'M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ court:'M2 5h20v14H2zM12 5v14M2 9h4v6H2m20 0h-4V9h4M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+ route:'M3 10 21 3l-7 18-3-8z', close:'M5 5l14 14M19 5 5 19',
+ refresh:'M21 5v6h-6m6 0A9 9 0 1 0 19 18', right:'M9 6l6 6-6 6',
+ trophy:'M6 3h12v5c0 11-12 11-12 0zM6 5H2q0 8 6 8M18 5h4q0 8-6 8M12 16v5m-5 0h10',
+ up:'M3 17l7-7 4 4 7-8m-7 0h7v7', chat:'M21 11a9 8 0 0 1-12 8l-6 2 2-5a9 8 0 1 1 16-5M8 11h.1m4 0h.1m4 0h.1'
+};
+const icon = key => '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[key]+'"/></svg>';
+document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const zone = 'America/Los_Angeles';
+const fmt = (date,options) => new Intl.DateTimeFormat('en-US',{timeZone:zone,...options}).format(date);
+const day = d => fmt(new Date(d+'T12:00Z'), {weekday:'short',month:'short',day:'numeric'});
+const today = () => demo?'2026-11-11':new Intl.DateTimeFormat('sv-SE',{timeZone:zone}).format(new Date());
+const stamp = d => fmt(new Date(d),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PT';
+const clock = t => (+t.slice(0,2)%12||12)+t.slice(2)+(+t.slice(0,2)>=12?' PM':' AM');
+function dateKey(s){
+  // The existing season uses US weekday/month strings with no year.
+  if (/^\d{4}-\d\d-\d\d$/.test(s) && !isNaN(Date.parse(s)) && new Date(s).toISOString().startsWith(s)) return s;
+  const m=/^[A-Z][a-z]{2}, ([A-Z][a-z]{2}) (\d{1,2})$/.exec(s);
+  if(!m) throw Error('Unknown date');
+  const key=new Date(m[1]+' '+m[2]+', '+(/Sep|Oct|Nov|Dec/.test(m[1])?2026:2027)+' UTC').toISOString().slice(0,10);
+  if(day(key)!==s) throw Error('Check season');
+  return key;
+}
+/* BEGIN event */
+const winter = {
+  start:'2026-11-14',end:'2026-11-15',name:'Example Invitational',status:'Confirmed',
+  venue:'Example City High School',address:'123 Demo Road, Example City, CA 00000',
+  notice:'Venue changed from Old Gym to Example City High School.',
+  games:[
+    {date:'2026-11-14',time:'12:15',opponent:'Example Falcons',court:'1'},
+    {date:'2026-11-14',time:'14:05',opponent:'Example Bears',court:'1'},
+    {date:'2026-11-15',time:'08:00',opponent:'Example Otters',court:'2'},
+    {date:'2026-11-15',time:'09:50',opponent:'Semifinal',court:'1 or 2',condition:'Top four only. 1st vs 4th on Court 2, 2nd vs 3rd on Court 1.',tentative:true},
+    {date:'2026-11-15',time:'11:40',opponent:'Final',court:'2',condition:'If Genesis wins the semifinal.'}
+  ]
+};
+/* END event */
+const sample = {...winter, name:'Sample Invitational',status:'Tentative',modified:'2026-12-16T09:20:00-08:00',notice:'Start time changed from noon to 12:15 PM.',games:winter.games.map(g=>({...g,tentative:true}))};
+const demo = location.search!=='?fixtures';
+/* BEGIN dataSource */
+const published = 'https://example.invalid/sample?gid=';
+/* END dataSource */
+async function read(gid,headers){
+  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),8000);
+  try {
+    const res=await fetch(published+gid+'&single=true&output=csv&t='+Date.now(),{cache:'no-store',signal:controller.signal,referrerPolicy:'no-referrer'});
+    if(!res.ok) throw Error('Sheet unavailable');
+    const [head,...rows]=parseCSV(await res.text());
+    if(!rows.length || !headers.every(h=>head.includes(h))) throw Error('Missing columns');
+    return rows.filter(row=>row.some(Boolean)).map(row=>Object.fromEntries(head.map((k,i)=>[k,(row[i]||'').trim()])));
+  } finally {clearTimeout(timer)}
+}
+// Match the reviewed weekend format only. Only numeric times and
+// courts can vary. Unrecognized text never becomes a game or leaves memory.
+function winterGames(note){
+  const time='(1[0-2]|[1-9]):([0-5][0-9])(am|pm)';
+  const court='Court ([1-9][0-9]?)';
+/* BEGIN syntax */
+  const pattern='^Example Invitational, 9U Pool A\\. Example City High School, 123 Demo Road, Example City, CA 00000 \\(not Old Gym\\)\\. Sat 11/14: '+
+    time+' vs Example Falcons \\('+court+'\\); '+time+' vs Example Bears \\('+court+'\\)\\. Sun 11/15: '+
+    time+' vs Example Otters \\('+court+'\\); '+time+' semifinal \\(tentative, if top 4: 1st vs 4th '+court+', 2nd vs 3rd '+court+'\\); final '+time+' '+court+'\\.$';
+  const m=new RegExp
+/* END syntax */(pattern,'i').exec(note);
+  if(!m)return null;
+  const games=winter.games.map((g,i)=>{
+    const n=[1,5,9,13,18][i];
+    const h=+m[n]%12+(m[n+2].toLowerCase()==='pm'?12:0);
+    const game={...g,time:String(h).padStart(2,'0')+':'+m[n+1],court:m[n+3]};
+    if(i===3){
+      game.court=m[17]+' or '+m[16];
+      game.condition='Top four only. 1st vs 4th on Court '+m[16]+', 2nd vs 3rd on Court '+m[17]+'.';
+    }
+    return game;
+  });
+  return games.some((g,i)=>i && games[i-1].date===g.date && games[i-1].time>=g.time)?null:games;
+}
+// Optional future extension to the existing tournament row. No second endpoint.
+// Reject incomplete or conflicting data instead of filling in a time or location.
+function structured(event,row){
+  const raw=JSON.parse(row['Public Games']);
+  if(!Array.isArray(raw)||!raw.length||raw.length>30||!row['Public Address'])throw Error('Missing games or address');
+  const label=(s,n)=>typeof s==='string'&&s.trim()&&s.length<=n&&!/[<>\r\n]/.test(s);
+  const games=raw.map(g=>{
+    if(!label(g.opponent,64)||!label(g.court,20)||!/^([01]\d|2[0-3]):[0-5]\d$/.test(g.time)||
+       !/^\d{4}-\d\d-\d\d$/.test(g.date)||dateKey(g.date)<event.start||g.date>event.end||
+       (g.condition!==undefined&&!label(g.condition,160))||
+       (g.tentative!==undefined&&typeof g.tentative!=='boolean')) throw Error('Check game row');
+    return {date:g.date,time:g.time,opponent:g.opponent,court:g.court,
+      tentative:event.status!=='Confirmed'||!!g.tentative,condition:g.condition||''};
+  }).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+  if(games.some((g,i)=>i&&g.date===games[i-1].date&&g.time===games[i-1].time))throw Error('Overlapping games');
+  return {...event,games,address:row['Public Address']};
+}
+function unpack(row){
+  const event={start:dateKey(row.Starts),end:dateKey(row.Ends||row.Starts),name:row.Tournament,
+    status:row.Status||'Tentative',venue:row.Venue||'Venue pending',games:[]};
+  if(event.end<event.start || !event.name) throw Error('Incomplete tournament');
+  if(row['Schedule Modified'] && /(?:Z|[+-]\d\d:\d\d)$/.test(row['Schedule Modified']) && isFinite(Date.parse(row['Schedule Modified']))) event.modified=row['Schedule Modified'];
+  if(/cancel/i.test(event.status)) return {...event,notice:'Tournament canceled. Check the official schedule.'};
+  if(row['Public Games']){
+    try{return structured(event,row)}
+    catch{return {...event,notice:'Game details could not be verified. Check the official schedule.'}}
+  }
+  // Keep projection tied to its scheduled weekend, venue and status.
+  // Never render or persist Notes, Source, or arbitrary text extracted from either.
+/* BEGIN venue */
+  if(event.name===winter.name && event.start===winter.start && event.end===winter.end && row.Venue==='Example City HS' && row.Status==='Confirmed'){
+/* END venue */
+    const games=winterGames(row.Notes);
+    if(games){
+      const changes=games.flatMap((g,i)=>{
+        const before=winter.games[i], notes=[];
+        if(g.time!==before.time)notes.push(day(g.date)+' '+g.opponent+' moved to '+clock(g.time)+'.');
+        if(g.court!==before.court)notes.push(g.opponent+' moved to Court '+g.court+'.');
+        return notes;
+      });
+      return {...winter,games,modified:event.modified,notice:[...changes,winter.notice].join(' ')};
+    }
+    event.notice='Game details changed. Check the official schedule for revised times and courts.';
+  }
+  return event;
+}
+// Official results and team-only box scores. Newest game first.
+/* BEGIN results */
+const results=[["Demo team 1","W","35-18"],["Demo team 2","W","36-18"],["Demo team 3","W","37-18"],["Demo team 4","W","38-18"],["Demo team 5","W","39-18"],["Demo team 6","W","40-18"],["Demo team 7","W","41-18"],["Demo team 8","W","42-18"],["Demo team 9","W","43-18"],["Demo team 10","W","44-18"],["Demo team 11","L","15-23"],["Demo team 12","W","46-18"],["Demo team 13","W","47-18"]];
+/* END results */
+const sampleStats=true;
+const boxes=[[25,9,12,1],[23,8,10,0],[27,6,9,2],[22,7,11,0],[23,8,14,0],[26,7,11,1],[19,5,6,0],[21,10,12,0]];
+/* BEGIN weekends */
+const weekends=[
+ ['Example Classic','Dec 5–6',0,4],
+ ['Demo tournament','Nov 21–22',4,8],
+ ['Example Cup','Nov 7–8',8,13]
+];
+/* END weekends */
+const stats=['Rebounds','Assists','Steals','Blocks'];
+const total=(i,start=0)=>boxes.slice(start,start+4).reduce((sum,b)=>sum+b[i],0);
+const avg=(i,start)=>total(i,start)/4;
+const delta=i=>avg(i,0)-avg(i,4);
+const direction=i=> (delta(i)>0?'+':'')+delta(i).toFixed(1);
+let summary={Record:'10-2',Trophies:'2'},summaryLive=false;
+function spark(i){
+  const a=boxes.map(b=>b[i]).reverse(),max=Math.max(...a),min=Math.min(...a);
+  const points=a.map((v,j)=>[j*14,28-24*(v-min)/(max-min||1)]);
+  return '<svg class="spark" viewBox="0 0 100 34" aria-hidden="true"><polygon points="0,34 '+points.join(' ')+' 98,34" fill="#ffebed" stroke="none"/><polyline points="'+points.join(' ')+'"/><circle fill="currentColor" cx="98" cy="'+points[7][1]+'" r="2"/></svg>';
+}
+function pulse(){
+  $('stats').innerHTML='<div class="ticker"><div><strong>'+esc(summary.Record.replace('-','–'))+'</strong>Record</div><div><strong>'+esc(summary.Trophies)+'</strong>Trophies</div><div><strong>4–0</strong>Dec 5–6</div></div>'+
+  '<div class="caption">'+(sampleStats?'Sample trends · ':'')+'Per game · Dec 5–6 vs Nov 21–22</div>'+
+  stats.slice(0,3).map((name,i)=>'<div class="metric"><b>'+name+'</b>'+spark(i)+'<strong>'+avg(i,0).toFixed(1)+'</strong><span class="'+(delta(i)>0?'gain':'')+'">'+direction(i)+'</span></div>').join('')+
+  (!summaryLive?'<small class="data-note">Season snapshot · Dec 16, 2026</small>':'');
+}
+function trends(){
+  modal(sampleStats?'Sample team trends':'Team trends','<p>Four games each weekend. Lines show the last eight games through Dec 6, 2026, oldest first.</p><table><thead><tr><th>Per game</th><th>Nov 21–22</th><th>Dec 5–6</th></tr></thead><tbody>'+
+    stats.map((name,i)=>'<tr><th>'+name+'</th><td>'+avg(i,4).toFixed(1)+'</td><td>'+avg(i,0).toFixed(1)+'</td></tr>').join('')+
+    '</tbody></table><h3>Winning the glass</h3><p>Genesis pulled down '+total(0)+' rebounds at the latest tournament, up from '+total(0,4)+' the previous weekend. The team also combined for '+total(1)+' assists and '+total(2)+' steals.</p><p>Figures use recorded team totals. Differences are calculated before rounding.</p>'+resource('game_stats'));
+}
+function record(games){
+  const wins=games.filter(g=>g[1]==='W').length;
+  return wins+'–'+(games.length-wins);
+}
+$('recaps').innerHTML=weekends.map(([name,date,a,b],i)=>'<button class="story" data-action="recap" data-index="'+i+'"><span>'+date+' · Recap</span><strong>'+name+'</strong><b>'+record(results.slice(a,b))+'</b>'+icon('arrow')+'</button>').join('');
+function recap(i){
+  const [name,date,a,b]=weekends[i],games=results.slice(a,b);
+  modal('Genesis Rewind','<h3>'+name+'</h3><p>'+date+', 2026 · '+record(games)+'</p>'+
+    games.reverse().map(([opp,w,score])=>'<div class="result"><b>'+esc(opp)+'</b><strong>'+w+' &nbsp; '+score+'</strong></div>').join('')+
+    (i<2?'<p>'+(sampleStats?'Sample stats · ':'')+total(0,a)+' rebounds, '+total(1,a)+' assists and '+total(2,a)+' steals across four games.</p>':'')+
+    '<h3>Watch the team</h3>'+resource('youtube_playlist')+resource('hoopiq')+resource('player_highlights'));
+}
+function resource(id){
+  if(sampleStats)id='sample_1';
+  return document.querySelector('#resources [data-resource-id="'+id+'"]').outerHTML;
+}
+let lastDay=today();
+let data={events:[winter],synced:null}, busy=false, failed=false, changed=false, activeDay='', upcoming, next;
+const cacheKey='genesis:season-26:schedule-v1';
+if(demo) data={events:[sample],synced:null};
+else try{
+  const saved=JSON.parse(localStorage.getItem(cacheKey));
+  if(saved?.synced && Date.now()-saved.synced<86400000 && Array.isArray(saved.events)) data=saved;
+}catch{}
+function freshness(){
+  const outdated=!data.synced || Date.now()-data.synced>900000;
+  const msg=demo?'Sample schedule · Local preview':failed?'Sync failed · Verify before leaving':busy?'Checking schedule…':outdated?'Schedule may be outdated':changed?'Schedule changed':'';
+  $('sync').innerHTML=(msg?'<b class="warning">'+msg+'</b>':'')+
+    '<span><i class="dot '+(failed||outdated?'stale':'')+'"></i>'+(data.synced?'Last sync · '+stamp(data.synced):demo?'No live sync':'Dec 16, 2026 snapshot · No successful sync')+'</span>'+
+    '<span>Last edit · '+(upcoming?.modified?stamp(upcoming.modified):'Unavailable')+'</span>';
+  const refresh=document.querySelector('[data-action="refresh"]');
+  refresh.disabled=busy;
+  refresh.hidden=demo;
+}
+async function sync(){
+  if(busy||demo)return;
+  busy=true;freshness();
+  read('101',['Record','Trophies']).then(([row])=>{
+    if(!/^\d+[-–]\d+$/.test(row.Record)||!/^\d+$/.test(row.Trophies))throw Error();
+    summary=row;summaryLive=true;pulse();
+  }).catch(()=>{summaryLive=false;summary={Record:'10-2',Trophies:'2'};pulse()});
+  try {
+    const rows=await read('102',['Starts','Ends','Venue','Tournament','Status','Notes']);
+    const events=rows.filter(r=>r.Status.toUpperCase()!=='OFF').map(unpack).sort((a,b)=>a.start.localeCompare(b.start));
+    if(!events.length) throw Error('Empty schedule');
+    const relevant=list=>list.filter(e=>e.end>=today()).map(({modified,...schedule})=>schedule);
+    const diff=data.synced && JSON.stringify(relevant(data.events))!==JSON.stringify(relevant(events));
+    const changedAt=diff?Date.now():data.changedAt;
+    changed=Date.now()-changedAt<86400000;
+    data={events,synced:Date.now(),changedAt};
+    try{localStorage.setItem(cacheKey,JSON.stringify(data))}catch{}
+    failed=false;
+  } catch {failed=true}
+  busy=false;
+  if($('modal').open && $('detail').querySelector('[data-action=calendar],[data-action=ics]'))$('modal').close();
+  render();
+}
+const future=()=>data.events.filter(e=>e.end>=today());
+const titleOf=g=>g.condition?g.opponent:'vs '+g.opponent;
+function badge(g){
+  return (g.tentative?'<em>Tentative</em>':'')+(g.condition?'<em>Conditional</em>':'');
+}
+function render(){
+  if(today()!==lastDay){activeDay='';lastDay=today()}
+  const now=today()+'T'+fmt(new Date(),{hourCycle:'h23',hour:'2-digit',minute:'2-digit'});
+  upcoming=future()[0];
+  const e=upcoming, games=e?.games||[];
+  next=games.find(g=>g.date+'T'+g.time>=now);
+  const g=next;
+  const heading=g?(g.condition?esc(g.opponent):'Genesis <i>vs</i> '+esc(g.opponent)):esc(e?.name||'5onfive Genesis');
+  const focus=document.activeElement;
+  const action=focus?.dataset.action,focusIndex=focus?.dataset.index;
+  const restore=action && ($('hero').contains(focus)||$('week').contains(focus));
+  $('hero').innerHTML=(failed?'<div class="caution">Sync failed. Verify these details before leaving.</div>':'')+
+    '<div class="kicker"><b>'+(demo?'Sample':g?.condition?'If qualified':g?'Next game':e?'Tournament':'Schedule')+'</b> '+(g?esc(e.name):'5onfive Genesis')+'</div>'+
+    '<h1>'+heading+'</h1>'+
+    (e?'<div class="meta"><span>'+icon('calendar')+(g?day(g.date):day(e.start)+' – '+day(e.end))+'</span>'+
+    (g?'<span>'+icon('clock')+clock(g.time)+' PT</span><span>'+icon('court')+'Court '+esc(g.court)+'</span>':'<span>'+esc(e.status)+'</span>')+'</div>'+
+    '<div class="place">'+icon('pin')+esc(e.venue)+(e.notice===winter.notice?' <span class="moved">New venue</span>':'')+'</div>'+
+    (g?badge(g)+(g.condition?' '+esc(g.condition):''):games.length?'No more scheduled games today.':(/cancel/i.test(e.status)?'This tournament has been canceled.':'Game times pending. Check the official schedule.')):'No upcoming tournaments posted.')+
+    '<div class="actions">'+(g?'<a class="primary" target="_blank" rel="noreferrer" data-action="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(e.address)+'">'+icon('route')+'Directions</a>'+
+    '<button data-action="calendar">'+icon('calendar')+'Add to calendar</button><button data-action="share" aria-label="Share game">'+icon('share')+'</button>':'<button class="primary" data-action="official">Official schedule '+icon('external')+'</button>')+'</div>';
+  const days=[...new Set(games.map(g=>g.date))];
+  if(!days.includes(activeDay)) activeDay=g?.date||days.at(-1);
+  $('week').innerHTML=!e?'<p>Waiting for the next tournament.</p>':
+    '<div class="weektitle"><div><strong>'+esc(e.name)+'</strong><small>'+esc(e.venue)+'</small></div><span class="status '+(e.status==='Confirmed'?'yes':'')+'">'+esc(e.status)+'</span></div>'+
+    (days.length?'<div class="days">'+days.map(d=>'<button data-action="day" data-day="'+d+'" aria-pressed="'+(d===activeDay)+'">'+day(d)+'</button>').join('')+'</div>'+
+    games.map((game,i)=>game.date!==activeDay?'':'<button class="game" data-action="game" data-index="'+i+'"><b>'+clock(game.time)+'</b><span><strong>'+esc(titleOf(game))+'</strong><small>Court '+esc(game.court)+(game.condition?' · '+esc(game.condition):'')+'</small>'+badge(game)+'</span>'+icon('right')+'</button>').join(''):
+    '<p>'+day(e.start)+' – '+day(e.end)+' · Times and courts pending</p>')+
+    (e.notice?'<div class="notice">'+icon('pin')+esc(e.notice)+'</div>':'')+
+    '<div class="weekfoot"><button data-action="official">Official schedule '+icon('external')+'</button><button data-action="shareweek">'+icon('share')+' Share schedule</button></div>';
+  freshness();
+  if(restore){
+    const candidates=[...document.querySelectorAll('#hero [data-action], #week [data-action]')];
+    candidates.find(el=>el.dataset.action===action&&el.dataset.index===focusIndex&&el.dataset.day===focus.dataset.day)?.focus({preventScroll:true});
+  }
+}
+function modal(title,html){
+  $('title').textContent=title;
+  $('detail').innerHTML=html;
+  if(!$('modal').open)$('modal').showModal();
+  $('modal').scrollTop=0;
+  $('modal').querySelector('button').focus();
+}
+function season(){
+  modal('All tournaments','<p>2026–27 season · Pacific time</p>'+future().map(e=>'<article><b>'+esc(e.name)+'</b><small>'+day(e.start)+' – '+day(e.end)+' · '+esc(e.status)+'</small>'+esc(e.venue)+'</article>').join('')+resource('tournament_schedule'));
+}
+function gameDetails(g){
+  modal('Game details','<h3>'+esc(titleOf(g))+'</h3>'+badge(g)+'<p>'+day(g.date)+' · '+clock(g.time)+' PT · Court '+esc(g.court)+'</p><p>'+esc(g.condition||'')+'</p><b>'+esc(upcoming.venue)+'</b><p>'+esc(upcoming.address)+'</p>'+
+    '<div class="choices"><a class="primary" target="_blank" rel="noreferrer" data-action="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(upcoming.address)+'">'+icon('route')+'Directions</a><button data-action="calendar">'+icon('calendar')+'Add to calendar</button><button data-action="share">'+icon('share')+'Share game</button></div>');
+}
+function gameLine(g){
+  return day(g.date)+' · '+clock(g.time)+' PT · '+titleOf(g)+' · Court '+g.court+(g.tentative?' (tentative)':'')+(g.condition?' — '+g.condition:'');
+}
+const hub='https://example.invalid/';
+const official=document.querySelector('#resources [data-resource-id]').href;
+function track(action){
+  try{window.gtag?.('event','genesis_dashboard_action',{feature:action})}catch{}
+}
+async function share(text){
+  try{
+    if(navigator.share){await navigator.share({text});track('shared');return}
+    await navigator.clipboard.writeText(text); if($('modal').open)$('modal').close();
+    $('toast').textContent='Copied to clipboard';
+    setTimeout(()=>$('toast').textContent='',2600);
+    track('copied');
+  }catch(err){
+    if(err.name==='AbortError')return;
+    modal('Copy to share','<textarea rows="8" aria-label="Share text" readonly>'+esc(text)+'</textarea>');
+    $('detail').querySelector('textarea').select();
+  }
+}
+function calendar(g){
+  const tentative=g.condition||g.tentative;
+  const summary=(demo?'SAMPLE · ':'')+(tentative?'Tentative · ':'')+'Genesis '+titleOf(g);
+  const place=upcoming.venue+', '+upcoming.address+' · Court '+g.court;
+  const details=(g.condition||'')+' Verify the schedule before leaving. '+official;
+  const start=(g.date+'T'+g.time+'00').replace(/[-:]/g,'');
+  const end=new Date(Date.parse(g.date+'T'+g.time+':00Z')+3600000).toISOString().replace(/[-:]/g,'').slice(0,15);
+  const query=new URLSearchParams({action:'TEMPLATE',text:summary,dates:start+'/'+end,ctz:zone,location:place,details});
+  function ics(s){return s.replace(/[\\;,]/g,'\\$&').replace(/\r?\n/g,'\\n')}
+  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//RMV//Genesis//EN','BEGIN:VEVENT',
+    'UID:genesis-'+start+'@rmvbasketball.com','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',
+    'DTSTART;TZID='+zone+':'+start,'DTEND;TZID='+zone+':'+end,'SUMMARY:'+ics(summary),'LOCATION:'+ics(place),'DESCRIPTION:'+ics(details),
+    'STATUS:'+(tentative?'TENTATIVE':'CONFIRMED'),'END:VEVENT','END:VCALENDAR',''];
+  const utf8=new TextEncoder();
+  const file=lines.map(line=>{
+    let text='',bytes=0;
+    for(const c of line){
+      const n=utf8.encode(c).length;
+      if(bytes+n>75){text+='\r\n ';bytes=1}
+      text+=c;bytes+=n;
+    }
+    return text;
+  }).join('\r\n');
+  modal('Add to calendar','<b>'+esc(summary)+'</b><p>'+esc(gameLine(g))+'</p><p>One-hour placeholder. Saved events won’t update automatically. Recheck the schedule on game day.</p><div class="choices"><a data-action="google_calendar" class="primary" target="_blank" rel="noreferrer" href="https://calendar.google.com/calendar/render?'+esc(query.toString())+'">Google Calendar '+icon('external')+'</a><a data-action="ics" download="genesis.ics" href="data:text/calendar;charset=utf-8,'+encodeURIComponent(file)+'">Apple / Outlook (.ics)</a></div>');
+}
+// Optional local interaction study. Only synthetic households, no remote writes.
+const activities=['Team snack','Gift exchange','Family meetup'];
+const answers=['Yes','Maybe','No'];
+function windowFor(games){
+  const minutes=g=>Number(g.time.slice(0,2))*60+Number(g.time.slice(3));
+  const show=t=>clock(String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0'));
+  for(let i=1;i<games.length;i++){
+    const a=games[i-1], b=games[i];
+    if(a.date!==b.date||a.condition||b.condition)continue;
+    const start=minutes(a)+60,end=minutes(b)-20;
+    if(end-start>=25)return day(a.date)+' · '+show(start)+' – '+show(end)+' PT';
+  }
+}
+let activity=0,reply=-1;
+function drawHuddle(){
+  if(!demo)return;
+  const slot=windowFor(sample.games);
+  $('huddle').hidden=!slot;
+  $('huddle').innerHTML='<div class="bar"><h2>The Huddle</h2><button data-action="create">New activity +</button></div>'+
+    '<div class="panel"><p>Local demo · Sample families only</p><button class="game" data-action="activity">'+icon('chat')+'<span><strong>'+activities[activity]+'</strong><small>'+slot+'</small></span>'+icon('right')+'</button></div>';
+}
+function activityView(){
+  const counts=answers.map((a,i)=>(activity===0?[4,2,1][i]:0)+(reply===i?1:0));
+  const pending=10-counts.reduce((a,b)=>a+b,0);
+  modal('The Huddle','<h3>'+activities[activity]+'</h3><p>'+windowFor(sample.games)+'</p><p>Sample only. This possible break assumes a 60-minute game and 20 minutes to warm up. Check for delays.</p><b>Your family</b><div class="days">'+
+    answers.map((a,i)=>'<button data-action="vote" aria-pressed="'+(i===reply)+'" data-index="'+i+'">'+a+' ('+counts[i]+')</button>').join('')+
+    '</div><p>'+pending+' of 10 sample families haven’t replied.</p><button data-action="invite">'+icon('share')+'Copy demo link</button><small>Local preview only. The link opens this example on this Mac. Responses reset on reload.</small>');
+}
+function openActivity(i){
+  activity=i;reply=-1;
+  history.replaceState(null,'','#huddle-'+i);
+  drawHuddle();activityView();
+}
+let selected;
+document.addEventListener('click',async ev=>{
+  if(sampleStats && ev.target.closest('a[target]'))ev.preventDefault();
+  const target=ev.target.closest('[data-action]');
+  if(!target)return;
+  const {action,index,day:chosen}=target.dataset;
+  track(action);
+  const g=target.closest('dialog')?selected:next;
+  const e=upcoming;
+  switch(action){
+    case 'activity':activityView();break;
+    case 'vote':reply=+index;activityView();break;
+    case 'create':modal('New sample activity','<p>Choose a local example for the break between games. This replaces the open example.</p><div class="choices">'+activities.map((a,i)=>'<button data-action="new" data-index="'+i+'">'+a+'</button>').join('')+'</div>');break;
+    case 'new':openActivity(+index);break;
+    case 'invite':{
+      const link=location.href.split('#')[0]+'#huddle-'+activity;
+      try{await navigator.clipboard.writeText(link);target.textContent='Demo link copied'}catch{modal('Copy demo link','<textarea readonly>'+esc(link)+'</textarea>')}
+      break;
+    }
+    case 'close':$('modal').close();break;
+    case 'refresh':sync();break;
+    case 'season':season();break;
+    case 'day':activeDay=chosen;render();document.querySelector('[data-day="'+chosen+'"]').focus({preventScroll:true});break;
+    case 'game':selected=e.games[index];gameDetails(selected);break;
+    case 'trends':trends();break;
+    case 'recap':recap(+index);break;
+    case 'film':modal('Game film',resource('youtube_playlist')+resource('hoopiq')+resource('player_highlights'));break;
+    case 'hub':share('5onfive Genesis Family Hub\n'+hub);break;
+    case 'share':
+    case 'shareweek':share([(demo?'SAMPLE · ':'')+'Genesis · '+e.name, e.venue, e.address,
+      ...(action==='share'?[gameLine(g)]:e.games.length?e.games.map(gameLine):[day(e.start)+' – '+day(e.end)+' · '+e.status]),
+      failed?'Sync failed. Check the source.':'Check for updates:',official].filter(Boolean).join('\n'));break;
+    case 'calendar':calendar(g);break;
+    case 'official':document.querySelector('#resources [data-resource-id]').click();break;
+  }
+});
+function highlight(){
+  document.querySelectorAll('nav a').forEach(a=>{
+    if(a.hash===(location.hash||'#home'))a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('hashchange',highlight);
+document.querySelector('nav').addEventListener('click',ev=>{
+  const link=ev.target.closest('a');
+  if(link)track('nav_'+link.hash.slice(1));
+});
+function check(){
+  if(document.hidden||$('modal').open)return;
+  render();
+  if(!data.synced || Date.now()-data.synced>=300000)sync();
+}
+document.addEventListener('visibilitychange',check);
+setInterval(check,60000);
+highlight();pulse();render();sync();drawHuddle();
+if(demo && /^#huddle-[012]$/.test(location.hash))openActivity(Number(location.hash.at(-1)));
+})();
+</script>
+<script>
+// Genesis resource-click tracking: one delegated listener covers every
+// [data-resource-id] link, including nested icon/text spans (event bubbling)
+// and keyboard activation (Enter on a focused link fires a native "click"
+// too). Never blocks navigation -- no preventDefault/stopPropagation, so
+// GA4 Enhanced Measurement's own outbound-click "click" event still fires
+// independently alongside this one.
+(function () {
+  function stripQuery(url) {
+    try {
+      var u = new URL(url, location.href);
+      return u.origin + u.pathname;
+    } catch (e) { return url; }
+  }
+  document.addEventListener("click", function (e) {
+    try {
+      var link = e.target.closest && e.target.closest("[data-resource-id]");
+      if (!link || !window.gtag) return;
+      var dest = link.href || "";
+      var external = true;
+      try { external = new URL(dest, location.href).hostname !== location.hostname; } catch (e2) {}
+      gtag("event", "genesis_resource_click", {
+        resource_id: link.dataset.resourceId,
+        resource_name: link.dataset.resourceName,
+        destination_url: stripQuery(dest),
+        link_type: external ? "external" : "internal"
+      });
+    } catch (e3) {}
+  });
+})();
+</script>
+</body>
+</html>
