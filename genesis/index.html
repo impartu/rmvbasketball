@@ -117,6 +117,22 @@ em{margin:6px 5px 0 0}
 .notice svg{width:16px}
 .weekfoot{margin-top:auto;padding:3px 0}
 .weekfoot button{font-size:13px}
+#week{flex:1;display:flex;flex-direction:column}
+.subscribe{width:100%;min-height:50px;justify-content:center;border-top:1px solid var(--line);color:var(--red)}
+.subscribe:hover{text-decoration:underline}
+#detail .subscribe{margin-top:16px}
+.subscriptions>*{justify-content:space-between;text-align:left;padding:11px 14px;font-size:15px}
+.subscriptions svg{color:var(--red)}
+.subscriptions small{line-height:1.3}
+#ical-url{width:100%;font:400 16px Nunito,Arial,sans-serif;padding:10px;border:1px solid var(--line);border-radius:8px;margin-top:10px}
+#copy-status:not(:empty){margin-top:8px;color:#11764b}
+#detail .delay{font-size:13px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+@media(max-height:620px){
+ dialog:has(.subscriptions){padding:14px}
+ .subscriptions{margin-top:12px;gap:7px}
+ .subscriptions>*{padding:8px 12px}
+ #detail .delay{margin-top:12px;padding-top:10px}
+}
 #stats{padding:22px;justify-content:space-between}
 .ticker{display:grid;grid-template-columns:repeat(3,1fr);padding:5px 0 21px;border-bottom:1px solid var(--line);text-align:center;color:var(--gray);font-size:13px}
 .ticker div+div{border-left:1px solid var(--line)}
@@ -283,7 +299,11 @@ button,a,body{font-synthesis:none}
 <div class="columns">
 <section id="schedule">
 <div class="bar"><h2>Schedule</h2><button data-action="season">All tournaments <i data-icon="arrow"></i></button></div>
-<div id="week" class="panel"></div>
+<div class="panel">
+  <div id="week"></div>
+  <button class="subscribe" data-action="subscribe" aria-haspopup="dialog"><i data-icon="calendar"></i>Subscribe to Team Calendar</button>
+</div>
+
 </section>
 <section id="pulse">
 <div class="bar"><h2>Team Pulse</h2><button data-action="trends">View trends <i data-icon="arrow"></i></button></div>
@@ -420,6 +440,7 @@ const paths = {
  clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
  route:'M3 10 21 3l-7 18-3-8z', close:'M5 5l14 14M19 5 5 19',
  refresh:'M21 5v6h-6m6 0A9 9 0 1 0 19 18', right:'M9 6l6 6-6 6',
+ copy:'M15 5V3H3v12h2M9 9h12v12H9z',
  trophy:'M6 3h12v5c0 11-12 11-12 0zM6 5H2q0 8 6 8M18 5h4q0 8-6 8M12 16v5m-5 0h10',
  up:'M3 17l7-7 4 4 7-8m-7 0h7v7'
 };
@@ -927,6 +948,38 @@ async function share(text){
     $('detail').querySelector('textarea').select();
   }
 }
+// One public calendar, with a native subscription link and a copyable HTTPS feed.
+const teamCalendarId='9b6b3888003742967a8f5c3cd666c641e34868bfc7149ba691405dc2dc2fcc77@group.calendar.google.com';
+const teamFeed='https://calendar.google.com/calendar/ical/'+encodeURIComponent(teamCalendarId)+'/public/basic.ics';
+function subscribe(){
+  modal('Team calendar',
+    '<p>Subscribe once to keep Genesis games up to date in your calendar.</p>'+
+    '<div class="choices subscriptions">'+
+      '<a data-action="subscribe_apple" href="'+teamFeed.replace('https:','webcal:')+'"><span>Apple Calendar<small>Confirm the subscription in Calendar.</small></span>'+icon('external')+'</a>'+
+      '<a data-action="subscribe_google" target="_blank" rel="noreferrer" href="https://calendar.google.com/calendar?cid='+btoa(teamCalendarId)+'"><span>Google Calendar<small>Sign in on a computer to subscribe.</small></span>'+icon('external')+'</a>'+
+      '<button data-action="copy_ical"><span>Copy iCal link<small>In Outlook or another app, choose Subscribe by URL.</small></span>'+icon('copy')+'</button>'+
+    '</div>'+
+    '<input id="ical-url" hidden readonly aria-label="Public iCal subscription URL" value="'+teamFeed+'">'+
+    '<small id="copy-status" role="status"></small>'+
+    '<p class="delay">Updates can be delayed. Check the <strong>Family Hub</strong> for last-minute changes.</p>');
+}
+async function copyFeed(){
+  const field=$('ical-url'),status=$('copy-status');
+  try{
+    await navigator.clipboard.writeText(teamFeed);
+    field.hidden=true;
+    status.textContent='iCal link copied.';
+    track('ical_copied');
+  }catch{
+    // The Wi-Fi preview uses HTTP, where automatic clipboard access may be unavailable.
+    field.hidden=false;
+    status.textContent='Select the full link above and choose Copy.';
+    field.focus();
+    field.select();
+    field.setSelectionRange(0,field.value.length);
+    status.scrollIntoView({block:'nearest'});
+  }
+}
 function calendar(g){
   const tentative=g.condition||g.tentative;
   const summary=(tentative?'Tentative · ':'')+'Genesis '+titleOf(g);
@@ -950,7 +1003,8 @@ function calendar(g){
     }
     return text;
   }).join('\r\n');
-  modal('Add to calendar','<b>'+esc(summary)+'</b><p>'+esc(gameLine(g))+'</p><p>One-hour placeholder. Saved events won’t update automatically. Recheck the schedule on game day.</p><div class="choices"><a data-action="google_calendar" class="primary" target="_blank" rel="noreferrer" href="https://calendar.google.com/calendar/render?'+esc(query.toString())+'">Google Calendar '+icon('external')+'</a><a data-action="ics" download="genesis.ics" href="data:text/calendar;charset=utf-8,'+encodeURIComponent(file)+'">Apple / Outlook (.ics)</a></div>');
+  modal('Add to calendar','<b>'+esc(summary)+'</b><p>'+esc(gameLine(g))+'</p><p>One-hour placeholder. Saved events won’t update automatically. Recheck the schedule on game day.</p><div class="choices"><a data-action="google_calendar" class="primary" target="_blank" rel="noreferrer" href="https://calendar.google.com/calendar/render?'+esc(query.toString())+'">Google Calendar '+icon('external')+'</a><a data-action="ics" download="genesis.ics" href="data:text/calendar;charset=utf-8,'+encodeURIComponent(file)+'">Apple / Outlook (.ics)</a></div>'+
+    document.querySelector('#schedule .subscribe').outerHTML);
 }
 let selected;
 document.addEventListener('click',async ev=>{
@@ -975,6 +1029,8 @@ document.addEventListener('click',async ev=>{
       ...(action==='share'?[gameLine(g)]:e.games.length?e.games.map(gameLine):[day(e.start)+' – '+day(e.end)+' · '+e.status]),
       'Check for updates:',hub].filter(Boolean).join('\n'));break;
     case 'calendar':calendar(g);break;
+    case 'subscribe':subscribe();break;
+    case 'copy_ical':await copyFeed();break;
     case 'official':document.querySelector('#resources [data-resource-id="tournament_schedule"]').click();break;
   }
 });
